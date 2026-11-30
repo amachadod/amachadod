@@ -1,22 +1,26 @@
 ## Alberto Machado Domínguez
 
-**Remote junior roles and internships: digital marketing, paid media and account management.**
-
-Spanish native · English B2 · Portuguese intermediate · Based in Portugal, working remotely · EU citizen
-
-Advertising and PR graduate (Universidad Complutense de Madrid), with experience in paid media (Meta, Google, LinkedIn, TikTok, Pinterest), content and client accounts.
+**Digital Marketing | Account Management | AI Creative & Automation**
 
 [Email](mailto:albertomachdom@gmail.com) · [LinkedIn](https://www.linkedin.com/in/alberto-machado-dom%C3%ADnguez-708290251/)
 
 ### What I do
 
-I plan and read paid media, keep client work organised, and build small tools so the repetitive parts take minutes instead of hours. Every tool below has a live demo you can click in under a minute, and none of them acts without a person approving first.
+I plan and read paid media, keep client work organised, and use AI to make creative work and repetitive tasks faster. Every tool below has a live demo you can click in under a minute, and none of them acts without a person approving first.
 
-**Start here, by what you're hiring for:**
+**Digital marketing**
+- [Plano](https://github.com/amachadod/plano): budget forecast for 20 markets and 6 channels
+- [Pulso](https://github.com/amachadod/pulso): read Meta, Google and TikTok ad exports
+- [AdsDetective](https://github.com/amachadod/adsdetective): see which competitor ads keep running
 
-- **Paid media:** [Plano](https://github.com/amachadod/plano) (budget forecast) · [Pulso](https://github.com/amachadod/pulso) (read ad exports) · [AdsDetective](https://github.com/amachadod/adsdetective) (competitor ads)
-- **Account management and customer success:** [Minuta](https://github.com/amachadod/minuta) (call notes to tasks) · [Posta](https://github.com/amachadod/posta) (email briefing and reply drafts)
-- **Social and content:** [Signalpost](https://github.com/amachadod/signalpost) (post planning) · [Rodaje](https://github.com/amachadod/rodaje) (video storyboards)
+**Account management**
+- [Minuta](https://github.com/amachadod/minuta): call notes become tasks with owners and deadlines
+- [Posta](https://github.com/amachadod/posta): morning email briefing and reply drafts
+
+**AI creative and automation**
+- [Rodaje](https://github.com/amachadod/rodaje): product brief to video storyboard, with a claims check
+- [Signalpost](https://github.com/amachadod/signalpost): plan and schedule posts for every network
+- [Threadline](https://github.com/amachadod/threadline), [AI Front Desk](https://github.com/amachadod/ai-front-desk) and a [job alerts workflow](https://github.com/amachadod/job-alerts-flow) in n8n
 
 ### At a glance
 
