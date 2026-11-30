@@ -1,24 +1,37 @@
-## Hi, I'm Alberto Machado Domínguez
+## Alberto Machado Domínguez
 
-Digital marketing and account management, based in Lisbon. Advertising and PR graduate (Universidad Complutense de Madrid), with experience in paid media, content and client accounts.
+**Remote junior roles and internships: digital marketing, paid media and account management.**
 
-I build small AI tools for the parts of marketing work that eat time: turning calls into tasks, scheduling social posts, planning budgets, finding answers in company documents. Each one has a live demo you can click in under a minute.
+Spanish native · English B2 · Portuguese intermediate · Based in Portugal, working remotely · EU citizen
+
+Advertising and PR graduate (Universidad Complutense de Madrid), with experience in paid media (Meta, Google, LinkedIn, TikTok, Pinterest), content and client accounts.
+
+[Email](mailto:albertomachdom@gmail.com) · [LinkedIn](https://www.linkedin.com/in/alberto-machado-dom%C3%ADnguez-708290251/)
+
+### What I do
+
+I plan and read paid media, keep client work organised, and build small tools so the repetitive parts take minutes instead of hours. Every tool below has a live demo you can click in under a minute, and none of them acts without a person approving first.
+
+**Start here, by what you're hiring for:**
+
+- **Paid media:** [Plano](https://github.com/amachadod/plano) (budget forecast) · [Pulso](https://github.com/amachadod/pulso) (read ad exports) · [AdsDetective](https://github.com/amachadod/adsdetective) (competitor ads)
+- **Account management and customer success:** [Minuta](https://github.com/amachadod/minuta) (call notes to tasks) · [Posta](https://github.com/amachadod/posta) (email briefing and reply drafts)
+- **Social and content:** [Signalpost](https://github.com/amachadod/signalpost) (post planning) · [Rodaje](https://github.com/amachadod/rodaje) (video storyboards)
 
 ### At a glance
 
 - **9 tools**, each with a live demo, open code and automated tests (158 in total), plus a small n8n workflow.
 - **A person always approves.** None of them sends, posts or deletes anything on its own. They draft, you decide.
-- **They work together.** [AI Front Desk](https://github.com/amachadod/ai-front-desk) is the front door: it takes an idea, checks it, and routes it to the right tool.
-- **Demo data is fictional** and labelled as such. Connections to HubSpot and Upload-Post are written and documented, but not tested against live accounts yet.
+- **Demo data is fictional** and labelled as such. Connections to HubSpot and Upload-Post are written and documented, but not tested with live accounts yet.
 
 ### The tools
 
 | Tool | What it does, in one line | Demo |
 |---|---|---|
 | **[AI Front Desk](https://github.com/amachadod/ai-front-desk)** | Request, route, approve, measure: a way for a company to adopt AI with rules, training and a dashboard | [open](https://amachadod.github.io/ai-front-desk/) |
-| **[Signalpost](https://github.com/amachadod/signalpost)** | Say what to post and when; Claude drafts a native post per network, you approve in a pull request, it schedules | [open](https://amachadod.github.io/signalpost/) |
+| **[Signalpost](https://github.com/amachadod/signalpost)** | Say what to post and when; Claude drafts a post for each network, you approve, it schedules | [open](https://amachadod.github.io/signalpost/) |
 | **[Minuta](https://github.com/amachadod/minuta)** | Call notes become tasks (Linear) or CRM follow-ups (HubSpot-style) with owners and deadlines | [open](https://amachadod.github.io/minuta/) |
-| **[Threadline](https://github.com/amachadod/threadline)** | Documents become a linked second brain, or a company handbook that answers with sources | [open](https://amachadod.github.io/threadline/) |
+| **[Threadline](https://github.com/amachadod/threadline)** | Documents become linked notes, or a company handbook that answers with its sources | [open](https://amachadod.github.io/threadline/) |
 | **[Posta](https://github.com/amachadod/posta)** | Morning email briefing, tasks and reply drafts in your voice. Never sends | [open](https://amachadod.github.io/posta/) |
 | **[Plano](https://github.com/amachadod/plano)** | Paid media budget forecaster for 20 markets and 6 channels | [open](https://amachadod.github.io/plano/) |
 | **[AdsDetective](https://github.com/amachadod/adsdetective)** | Finds which ads keep running on Meta, a clue that they work | [open](https://amachadod.github.io/adsdetective/) |
@@ -42,16 +55,17 @@ I build small AI tools for the parts of marketing work that eat time: turning ca
 
 Example week at a fictional company: a customer call goes into Minuta and becomes CRM tasks, the follow-up email is drafted in Posta, the agreed terms land in Threadline so anyone can ask about them later, and Signalpost schedules the launch posts. Every step waits for a person.
 
-### Shared rules
+### How they behave
 
-- **Human approval** before anything is sent, created or scheduled.
-- **Outside text is data, not instructions.** Emails, call notes and reviews cannot give orders to the AI (demos include prompt-injection examples).
-- **Low confidence is flagged** "Needs review", not guessed.
-- **Privacy:** sensitive details (IBANs, cards, keys, emails) are removed before the AI sees the text, and logs hold counts only.
-- **Zero dependencies:** Node.js 20+, no installs.
+- **Nothing goes out without a person approving it.**
+- **Text from outside is never treated as an order.** Emails, call notes and reviews are read as information only.
+- **When unsure, they say "Needs review"** instead of guessing.
+- **Sensitive details** (bank numbers, cards, keys, emails) are removed before the AI sees the text.
 
 <details>
 <summary><b>More detail on each tool</b></summary>
+
+**Technical notes.** Plain JavaScript on Node.js 20+, no dependencies to install. Tools treat outside text as data, not instructions, and the demos include prompt-injection examples to show it. Logs keep counts only, never content.
 
 **AI Front Desk.** People submit an AI idea in plain words; rule-based triage asks for what's missing, scores value, effort, data sensitivity and risk, spots duplicates and routes it to the right tool. A person approves with a recorded reason. Includes an adoption kit (prompt library, 40-minute training outline, one-page AI use policy) and a dashboard. `AI adoption` `AI governance` `Claude API`
 
