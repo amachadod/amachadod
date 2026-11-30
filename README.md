@@ -6,7 +6,7 @@ I build small AI tools for the parts of marketing work that eat time: turning ca
 
 ### At a glance
 
-- **7 tools**, each with a live demo, open code and automated tests (110 in total).
+- **9 tools**, each with a live demo, open code and automated tests (158 in total), plus a small n8n workflow.
 - **A person always approves.** None of them sends, posts or deletes anything on its own. They draft, you decide.
 - **They work together.** [AI Front Desk](https://github.com/amachadod/ai-front-desk) is the front door: it takes an idea, checks it, and routes it to the right tool.
 - **Demo data is fictional** and labelled as such. Connections to HubSpot and Upload-Post are written and documented, but not tested against live accounts yet.
@@ -22,6 +22,8 @@ I build small AI tools for the parts of marketing work that eat time: turning ca
 | **[Posta](https://github.com/amachadod/posta)** | Morning email briefing, tasks and reply drafts in your voice. Never sends | [open](https://amachadod.github.io/posta/) |
 | **[Plano](https://github.com/amachadod/plano)** | Paid media budget forecaster for 20 markets and 6 channels | [open](https://amachadod.github.io/plano/) |
 | **[AdsDetective](https://github.com/amachadod/adsdetective)** | Finds which ads keep running on Meta, a clue that they work | [open](https://amachadod.github.io/adsdetective/) |
+| **[Rodaje](https://github.com/amachadod/rodaje)** | Product brief becomes a 6-scene video storyboard with one prompt per shot, a claims check and an approval step | [open](https://amachadod.github.io/rodaje/) |
+| **[Pulso](https://github.com/amachadod/pulso)** | Paste Meta, Google and TikTok ad exports: CPA, ROAS, break-even and tests worth running | [open](https://amachadod.github.io/pulso/) |
 
 ### How they fit together
 
@@ -34,7 +36,8 @@ I build small AI tools for the parts of marketing work that eat time: turning ca
    calls→tasks  email→tasks  documents→    posts→
                 + drafts     answers       scheduled
 
-  Marketing loop: AdsDetective (research) → Plano (budget) → Signalpost (publish)
+  Marketing loop: AdsDetective (research) → Plano (budget) → Rodaje (create)
+                  → Signalpost (publish) → Pulso (measure) → back to Plano
 ```
 
 Example week at a fictional company: a customer call goes into Minuta and becomes CRM tasks, the follow-up email is drafted in Posta, the agreed terms land in Threadline so anyone can ask about them later, and Signalpost schedules the launch posts. Every step waits for a person.
@@ -63,6 +66,12 @@ Example week at a fictional company: a customer call goes into Minuta and become
 **Plano.** Splits a budget across Meta, Google Search, YouTube, TikTok, LinkedIn and Pinterest, forecasts impressions, clicks, CPA and ROAS, and compares the same plan across countries. `Media planning` `Paid social` `JavaScript`
 
 **AdsDetective.** Reads Meta's public Ad Library and ranks advertisers by how long their ads stay live. Also includes a research playbook for Meta, Google, TikTok and LinkedIn ad libraries. The demo uses sample data. `Meta Ad Library API` `Ad research`
+
+**Rodaje.** Turns a product brief into six scenes with one camera move each, the product described the same way in every prompt, and a claims check (cures, guarantees, "clinically proven"). Nothing is ready until a named person approves. No video is generated. Example storyboards are hand-written, and the Claude mode has not been run against the live API. `Video prompts` `Claims review` `Claude API`
+
+**Pulso.** Reads ad exports from Meta, Google and TikTok (including semicolon files with decimal commas), works out CPA, ROAS, AOV and break-even, and lists tests worth running with plain caveats when there is too little data. Demo data is fictional. `Paid media reporting` `CSV` `JavaScript`
+
+**Job alerts flow.** An [n8n workflow](https://github.com/amachadod/job-alerts-flow) that reads a job feed, keeps remote roles and adds them to a Google Sheet. Designed, not yet tested with live accounts. `n8n` `Google Sheets`
 
 </details>
 
