@@ -2,30 +2,27 @@
 
 **Digital Marketing | Account Management | AI Creative & Automation**
 
-[Email](mailto:albertomachdom@gmail.com) · [LinkedIn](https://www.linkedin.com/in/alberto-machado-dom%C3%ADnguez-708290251/) · [albertomachado.com](https://albertomachado.com)
+[albertomachado.com](https://albertomachado.com) · [LinkedIn](https://www.linkedin.com/in/alberto-machado-dom%C3%ADnguez-708290251/) · [Email](mailto:albertomachdom@gmail.com)
 
-<a href="video/showreel.mp4"><img src="video/showreel.gif" width="100%" alt="A 28-second animation. A tin of tea travels through one product launch and seven tools: AdsDetective for research, Plano for budget, Rodaje for video, Signalpost for publishing, Recado for email, Barrio for community and Pulso for results. Then Minuta and Posta for client work."></a>
+<a href="https://albertomachado.com/studio/tools"><img src="video/oficio.webp" width="100%" alt="Short film of Oficio, an automation OS made of nine small AI tools for marketing. A dot travels from tool to tool while each one does its job on screen, and ends on the nine app icons and the name Alberto Machado."></a>
 
-I plan and read paid media, keep client work organised, film and edit, and use AI to make the slow parts faster. These are the tools I built for that. Each has a demo you can click in under a minute.
+<p align="right"><sub><a href="https://albertomachado.com/studio/tools">Watch the full film with sound</a></sub></p>
 
-### One launch, start to finish
+I plan and read paid media, keep client work organised, film and edit, and use AI to make the slow parts faster.
 
-| Step | Tool | What it does | Demo |
-|---|---|---|---|
-| Research | **[AdsDetective](https://github.com/amachadod/adsdetective)** | See which competitor ads keep running | [open](https://amachadod.github.io/adsdetective/) |
-| Budget | **[Plano](https://github.com/amachadod/plano)** | Forecast what a budget buys in 20 markets and 6 channels | [open](https://amachadod.github.io/plano/) |
-| Create | **[Rodaje](https://github.com/amachadod/rodaje)** | Turn a brief into a video plan: what to film, what to generate with AI | [open](https://amachadod.github.io/rodaje/) |
-| Publish | **[Signalpost](https://github.com/amachadod/signalpost)** | Plan a week of posts, written for each network | [open](https://amachadod.github.io/signalpost/) |
-| Email | **[Recado](https://github.com/amachadod/recado)** | Plan email flows and see what one customer would really receive | [open](https://amachadod.github.io/recado/) |
-| Community | **[Barrio](https://github.com/amachadod/barrio)** | Sort comments by urgency and answer in English, Spanish and Portuguese | [open](https://amachadod.github.io/barrio/) |
-| Measure | **[Pulso](https://github.com/amachadod/pulso)** | Read Meta, Google and TikTok exports and find what paid off | [open](https://amachadod.github.io/pulso/) |
+**Oficio** is the automation OS I built for that: nine AI tools, made for marketing and adaptable to other fields. Each one has a demo you can click in under a minute.
 
-### Client work
-
-| Tool | What it does | Demo |
-|---|---|---|
-| **[Minuta](https://github.com/amachadod/minuta)** | Turn call notes into tasks with owners and deadlines | [open](https://amachadod.github.io/minuta/) |
-| **[Posta](https://github.com/amachadod/posta)** | Turn an inbox into a morning briefing and reply drafts | [open](https://amachadod.github.io/posta/) |
+<table>
+<tr><td width="76"><a href="https://amachadod.github.io/adsdetective/"><img src="icons/adsdetective.png" width="52" height="52" alt="AdsDetective demo"></a></td><td><b><a href="https://github.com/amachadod/adsdetective">AdsDetective</a></b><br>Finds the competitor ads that keep running</td><td>Research</td><td nowrap><a href="https://amachadod.github.io/adsdetective/">Open demo</a></td></tr>
+<tr><td width="76"><a href="https://amachadod.github.io/plano/"><img src="icons/plano.png" width="52" height="52" alt="Plano demo"></a></td><td><b><a href="https://github.com/amachadod/plano">Plano</a></b><br>Shows what a budget can buy in 20 markets and 6 channels</td><td>Budget</td><td nowrap><a href="https://amachadod.github.io/plano/">Open demo</a></td></tr>
+<tr><td width="76"><a href="https://amachadod.github.io/rodaje/"><img src="icons/rodaje.png" width="52" height="52" alt="Rodaje demo"></a></td><td><b><a href="https://github.com/amachadod/rodaje">Rodaje</a></b><br>Turns a brief into a video plan: what to film, what to generate with AI</td><td>Create</td><td nowrap><a href="https://amachadod.github.io/rodaje/">Open demo</a></td></tr>
+<tr><td width="76"><a href="https://amachadod.github.io/signalpost/"><img src="icons/signalpost.png" width="52" height="52" alt="Signalpost demo"></a></td><td><b><a href="https://github.com/amachadod/signalpost">Signalpost</a></b><br>Writes a week of posts, one for each network</td><td>Publish</td><td nowrap><a href="https://amachadod.github.io/signalpost/">Open demo</a></td></tr>
+<tr><td width="76"><a href="https://amachadod.github.io/recado/"><img src="icons/recado.png" width="52" height="52" alt="Recado demo"></a></td><td><b><a href="https://github.com/amachadod/recado">Recado</a></b><br>Plans email flows and stops selling once someone buys</td><td>Email</td><td nowrap><a href="https://amachadod.github.io/recado/">Open demo</a></td></tr>
+<tr><td width="76"><a href="https://amachadod.github.io/barrio/"><img src="icons/barrio.png" width="52" height="52" alt="Barrio demo"></a></td><td><b><a href="https://github.com/amachadod/barrio">Barrio</a></b><br>Puts the urgent comment first and answers in English, Spanish and Portuguese</td><td>Community</td><td nowrap><a href="https://amachadod.github.io/barrio/">Open demo</a></td></tr>
+<tr><td width="76"><a href="https://amachadod.github.io/pulso/"><img src="icons/pulso.png" width="52" height="52" alt="Pulso demo"></a></td><td><b><a href="https://github.com/amachadod/pulso">Pulso</a></b><br>Reads Meta, Google and TikTok exports and shows which ads paid off</td><td>Measure</td><td nowrap><a href="https://amachadod.github.io/pulso/">Open demo</a></td></tr>
+<tr><td width="76"><a href="https://amachadod.github.io/minuta/"><img src="icons/minuta.png" width="52" height="52" alt="Minuta demo"></a></td><td><b><a href="https://github.com/amachadod/minuta">Minuta</a></b><br>Turns call notes into tasks with owners and deadlines</td><td>Calls</td><td nowrap><a href="https://amachadod.github.io/minuta/">Open demo</a></td></tr>
+<tr><td width="76"><a href="https://amachadod.github.io/posta/"><img src="icons/posta.png" width="52" height="52" alt="Posta demo"></a></td><td><b><a href="https://github.com/amachadod/posta">Posta</a></b><br>Turns an inbox into a morning briefing and reply drafts</td><td>Inbox</td><td nowrap><a href="https://amachadod.github.io/posta/">Open demo</a></td></tr>
+</table>
 
 ### What they have in common
 
@@ -38,7 +35,7 @@ I plan and read paid media, keep client work organised, film and edit, and use A
 <details>
 <summary><b>More detail on each tool</b></summary>
 
-**Technical notes.** Plain JavaScript on Node.js 20+, no dependencies to install. Tools treat outside text as data, not instructions, and the demos include prompt-injection examples to show it. Logs keep counts only, never content. 203 automated tests across ten tools run on every change. The video at the top is drawn by code from [one file](video/tools.json), so it updates when the tools do.
+**Technical notes.** Plain JavaScript on Node.js 20+, no dependencies to install. Tools treat outside text as data, not instructions, and the demos include prompt-injection examples to show it. Logs keep counts only, never content. 203 automated tests across ten tools run on every change. The film at the top is also [drawn by code](video/README.md). I directed the concept, identity, film and sound, and made them with Claude as assistant.
 
 **AI Front Desk.** People submit an AI idea in plain words; rule-based triage asks for what's missing, scores value, effort, data sensitivity and risk, spots duplicates and routes it to the right tool. A person approves with a recorded reason. Includes an adoption kit (prompt library, 40-minute training outline, one-page AI use policy) and a dashboard. `AI adoption` `AI governance` `Claude API`
 

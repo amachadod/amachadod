@@ -1,14 +1,12 @@
-# The profile video
+# The Oficio film
 
-`tools.json` is the script. `index.html` draws it. `render.mjs` films it into `showreel.mp4` (1920 x 1080) and `showreel.gif`.
+`oficio-film.mp4` is the full film with sound (45 seconds). `oficio.webp` is the short silent version on the profile.
 
-**To change it:** edit `tools.json` on GitHub and commit. The workflow renders the new video and commits it, which takes a few minutes.
+The film is drawn by code. `source/film.json` holds every word and number, `source/index.html` draws each frame, and `source/render.mjs` films it:
 
-- **Change a tool:** edit its text, numbers or colours.
-- **Delete a tool:** remove its block, and update the number in `intro`.
-- **Add a tool:** copy a block. Use `"scene": "list"` with three to five short lines in `rows` if none of the other drawings fit.
-- **Length:** must stay at 30 seconds or less. If it does not, the render stops and says so. Lower `seconds.tool`.
+```
+npm install playwright && npx playwright install chromium
+node source/render.mjs --out film.mp4
+```
 
-To render on a computer: Node.js 20+, ffmpeg, `npm install playwright`, then `node render.mjs`.
-
-The numbers come from the fictional examples in each tool's demo. Fonts: Bricolage Grotesque and DM Mono, SIL Open Font License.
+It needs Node.js 20+ and ffmpeg, renders in 4K without sound, and takes about 20 minutes. All data shown is fictional. The font is Host Grotesk (SIL Open Font License).

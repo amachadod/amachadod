@@ -1,0 +1,186 @@
+{
+ "beat": 0.42,
+ "go": 12,
+ "app": 8,
+ "end": 23,
+ "note": "Demo data is fictional",
+ "intro": [
+  [
+   "The automation OS",
+   "for your company"
+  ],
+  [
+   "Made for marketing",
+   "Adapts to anything"
+  ]
+ ],
+ "apps": [
+  {
+   "id": "adsdetective",
+   "name": "AdsDetective",
+   "means": "one who follows clues",
+   "does": [
+    "Finds the ads that",
+    "keep running."
+   ],
+   "value": 214,
+   "label": "days running",
+   "at": 0.71,
+   "color": [
+    "#ffb08a",
+    "#ff4a24",
+    "#ffd9bd"
+   ]
+  },
+  {
+   "id": "plano",
+   "name": "Plano",
+   "means": "a plan, a map",
+   "does": [
+    "Shows what a",
+    "budget can buy."
+   ],
+   "value": 279,
+   "label": "sales forecast",
+   "at": 0.46,
+   "color": [
+    "#ddd3ff",
+    "#8d76ff",
+    "#f1e6ff"
+   ]
+  },
+  {
+   "id": "rodaje",
+   "name": "Rodaje",
+   "means": "a film shoot",
+   "does": [
+    "Plans what to film,",
+    "what to generate."
+   ],
+   "value": 6,
+   "label": "scenes planned",
+   "at": 0.6,
+   "color": [
+    "#ffd3e6",
+    "#f25fa6",
+    "#ffe9e2"
+   ]
+  },
+  {
+   "id": "signalpost",
+   "name": "Signalpost",
+   "means": "a sign that shows the way",
+   "does": [
+    "Writes a post",
+    "for each network."
+   ],
+   "value": 5,
+   "label": "networks, one approval",
+   "at": 0.6,
+   "color": [
+    "#fdf08a",
+    "#ffb21f",
+    "#fffbd2"
+   ]
+  },
+  {
+   "id": "recado",
+   "name": "Recado",
+   "means": "a message",
+   "does": [
+    "Stops selling",
+    "once they buy."
+   ],
+   "value": 2,
+   "label": "emails held back",
+   "at": 0.4,
+   "color": [
+    "#c6dcf8",
+    "#4f83ee",
+    "#e9e3ff"
+   ]
+  },
+  {
+   "id": "barrio",
+   "name": "Barrio",
+   "means": "a neighbourhood",
+   "does": [
+    "Puts the urgent",
+    "comment first."
+   ],
+   "value": 1,
+   "label": "hour to answer",
+   "at": 0.12,
+   "color": [
+    "#b9e4c9",
+    "#35a37e",
+    "#e9f5c0"
+   ]
+  },
+  {
+   "id": "pulso",
+   "name": "Pulso",
+   "means": "a pulse",
+   "does": [
+    "Shows which",
+    "ads paid off."
+   ],
+   "value": 3.02,
+   "unit": "x",
+   "label": "return on ad spend",
+   "at": 0.76,
+   "color": [
+    "#eaf79c",
+    "#93d426",
+    "#fffbc9"
+   ]
+  },
+  {
+   "id": "minuta",
+   "name": "Minuta",
+   "means": "the minutes of a meeting",
+   "does": [
+    "Turns a call",
+    "into tasks."
+   ],
+   "value": 3,
+   "label": "tasks with an owner",
+   "at": 0.3,
+   "color": [
+    "#f3c4b2",
+    "#cf6d52",
+    "#ffe5d4"
+   ]
+  },
+  {
+   "id": "posta",
+   "name": "Posta",
+   "means": "a relay for letters",
+   "does": [
+    "Turns an inbox",
+    "into a briefing."
+   ],
+   "value": 2,
+   "label": "need you today",
+   "at": 0.2,
+   "color": [
+    "#ffe2b8",
+    "#ff9440",
+    "#ffdfe2"
+   ]
+  }
+ ],
+ "words": [
+  "marketing",
+  "hotels",
+  "clinics",
+  "music",
+  "shops",
+  "your company"
+ ],
+ "last": "You decide",
+ "finale": {
+  "name": "Alberto Machado",
+  "url": "albertomachado.com"
+ }
+}
