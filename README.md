@@ -2,74 +2,43 @@
 
 **Digital Marketing | Account Management | AI Creative & Automation**
 
-[Email](mailto:albertomachdom@gmail.com) · [LinkedIn](https://www.linkedin.com/in/alberto-machado-dom%C3%ADnguez-708290251/)
+[Email](mailto:albertomachdom@gmail.com) · [LinkedIn](https://www.linkedin.com/in/alberto-machado-dom%C3%ADnguez-708290251/) · [albertomachado.com](https://albertomachado.com)
 
-### What I do
+<a href="video/showreel.mp4"><img src="video/showreel.gif" width="100%" alt="A 28-second animation. A tin of tea travels through one product launch and seven tools: AdsDetective for research, Plano for budget, Rodaje for video, Signalpost for publishing, Recado for email, Barrio for community and Pulso for results. Then Minuta and Posta for client work."></a>
 
-I plan and read paid media, keep client work organised, and use AI to make creative work and repetitive tasks faster. Every tool below has a live demo you can click in under a minute, and none of them acts without a person approving first.
+I plan and read paid media, keep client work organised, film and edit, and use AI to make the slow parts faster. These are the tools I built for that. Each has a demo you can click in under a minute.
 
-**Digital marketing**
-- [Plano](https://github.com/amachadod/plano): budget forecast for 20 markets and 6 channels
-- [Pulso](https://github.com/amachadod/pulso): read Meta, Google and TikTok ad exports
-- [AdsDetective](https://github.com/amachadod/adsdetective): see which competitor ads keep running
+### One launch, start to finish
 
-**Account management**
-- [Minuta](https://github.com/amachadod/minuta): call notes become tasks with owners and deadlines
-- [Posta](https://github.com/amachadod/posta): morning email briefing and reply drafts
+| Step | Tool | What it does | Demo |
+|---|---|---|---|
+| Research | **[AdsDetective](https://github.com/amachadod/adsdetective)** | See which competitor ads keep running | [open](https://amachadod.github.io/adsdetective/) |
+| Budget | **[Plano](https://github.com/amachadod/plano)** | Forecast what a budget buys in 20 markets and 6 channels | [open](https://amachadod.github.io/plano/) |
+| Create | **[Rodaje](https://github.com/amachadod/rodaje)** | Turn a brief into a video plan: what to film, what to generate with AI | [open](https://amachadod.github.io/rodaje/) |
+| Publish | **[Signalpost](https://github.com/amachadod/signalpost)** | Plan a week of posts, written for each network | [open](https://amachadod.github.io/signalpost/) |
+| Email | **[Recado](https://github.com/amachadod/recado)** | Plan email flows and see what one customer would really receive | [open](https://amachadod.github.io/recado/) |
+| Community | **[Barrio](https://github.com/amachadod/barrio)** | Sort comments by urgency and answer in English, Spanish and Portuguese | [open](https://amachadod.github.io/barrio/) |
+| Measure | **[Pulso](https://github.com/amachadod/pulso)** | Read Meta, Google and TikTok exports and find what paid off | [open](https://amachadod.github.io/pulso/) |
 
-**AI creative and automation**
-- [Rodaje](https://github.com/amachadod/rodaje): product brief to video storyboard, with a claims check
-- [Signalpost](https://github.com/amachadod/signalpost): plan and schedule posts for every network
-- [Threadline](https://github.com/amachadod/threadline), [AI Front Desk](https://github.com/amachadod/ai-front-desk) and a [job alerts workflow](https://github.com/amachadod/job-alerts-flow) in n8n
+### Client work
 
-### At a glance
-
-- **9 tools**, each with a live demo, open code and automated tests (158 in total), plus a small n8n workflow.
-- **A person always approves.** None of them sends, posts or deletes anything on its own. They draft, you decide.
-- **Demo data is fictional** and labelled as such. Connections to HubSpot and Upload-Post are written and documented, but not tested with live accounts yet.
-
-### The tools
-
-| Tool | What it does, in one line | Demo |
+| Tool | What it does | Demo |
 |---|---|---|
-| **[AI Front Desk](https://github.com/amachadod/ai-front-desk)** | Request, route, approve, measure: a way for a company to adopt AI with rules, training and a dashboard | [open](https://amachadod.github.io/ai-front-desk/) |
-| **[Signalpost](https://github.com/amachadod/signalpost)** | Say what to post and when; Claude drafts a post for each network, you approve, it schedules | [open](https://amachadod.github.io/signalpost/) |
-| **[Minuta](https://github.com/amachadod/minuta)** | Call notes become tasks (Linear) or CRM follow-ups (HubSpot-style) with owners and deadlines | [open](https://amachadod.github.io/minuta/) |
-| **[Threadline](https://github.com/amachadod/threadline)** | Documents become linked notes, or a company handbook that answers with its sources | [open](https://amachadod.github.io/threadline/) |
-| **[Posta](https://github.com/amachadod/posta)** | Morning email briefing, tasks and reply drafts in your voice. Never sends | [open](https://amachadod.github.io/posta/) |
-| **[Plano](https://github.com/amachadod/plano)** | Paid media budget forecaster for 20 markets and 6 channels | [open](https://amachadod.github.io/plano/) |
-| **[AdsDetective](https://github.com/amachadod/adsdetective)** | Finds which ads keep running on Meta, a clue that they work | [open](https://amachadod.github.io/adsdetective/) |
-| **[Rodaje](https://github.com/amachadod/rodaje)** | Product brief becomes a 6-scene video storyboard with one prompt per shot, a claims check and an approval step | [open](https://amachadod.github.io/rodaje/) |
-| **[Pulso](https://github.com/amachadod/pulso)** | Paste Meta, Google and TikTok ad exports: CPA, ROAS, break-even and tests worth running | [open](https://amachadod.github.io/pulso/) |
+| **[Minuta](https://github.com/amachadod/minuta)** | Turn call notes into tasks with owners and deadlines | [open](https://amachadod.github.io/minuta/) |
+| **[Posta](https://github.com/amachadod/posta)** | Turn an inbox into a morning briefing and reply drafts | [open](https://amachadod.github.io/posta/) |
 
-### How they fit together
+### What they have in common
 
-```
-  an idea ──► AI Front Desk ──► checks it, scores it, routes it
-                    │
-        ┌───────────┼────────────┬─────────────┐
-        ▼           ▼            ▼             ▼
-     Minuta       Posta      Threadline    Signalpost
-   calls→tasks  email→tasks  documents→    posts→
-                + drafts     answers       scheduled
+- **AI drafts, a person decides.** Nothing is sent, posted or deleted without approval.
+- **When unsure, they ask.** Unclear cases go to a person instead of being guessed.
+- **Honest demos.** The brands and data are fictional and labelled. The live connections (Meta, Gmail, Linear, HubSpot, Upload-Post) are written but not yet tested with real accounts.
 
-  Marketing loop: AdsDetective (research) → Plano (budget) → Rodaje (create)
-                  → Signalpost (publish) → Pulso (measure) → back to Plano
-```
-
-Example week at a fictional company: a customer call goes into Minuta and becomes CRM tasks, the follow-up email is drafted in Posta, the agreed terms land in Threadline so anyone can ask about them later, and Signalpost schedules the launch posts. Every step waits for a person.
-
-### How they behave
-
-- **Nothing goes out without a person approving it.**
-- **Text from outside is never treated as an order.** Emails, call notes and reviews are read as information only.
-- **When unsure, they say "Needs review"** instead of guessing.
-- **Sensitive details** (bank numbers, cards, keys, emails) are removed before the AI sees the text.
+**Also here:** [Threadline](https://github.com/amachadod/threadline) (documents that answer questions with sources), [AI Front Desk](https://github.com/amachadod/ai-front-desk) (how a company can adopt AI safely) and a [job alerts workflow](https://github.com/amachadod/job-alerts-flow) for n8n, not yet run live.
 
 <details>
 <summary><b>More detail on each tool</b></summary>
 
-**Technical notes.** Plain JavaScript on Node.js 20+, no dependencies to install. Tools treat outside text as data, not instructions, and the demos include prompt-injection examples to show it. Logs keep counts only, never content.
+**Technical notes.** Plain JavaScript on Node.js 20+, no dependencies to install. Tools treat outside text as data, not instructions, and the demos include prompt-injection examples to show it. Logs keep counts only, never content. 203 automated tests across ten tools run on every change. The video at the top is drawn by code from [one file](video/tools.json), so it updates when the tools do.
 
 **AI Front Desk.** People submit an AI idea in plain words; rule-based triage asks for what's missing, scores value, effort, data sensitivity and risk, spots duplicates and routes it to the right tool. A person approves with a recorded reason. Includes an adoption kit (prompt library, 40-minute training outline, one-page AI use policy) and a dashboard. `AI adoption` `AI governance` `Claude API`
 
@@ -83,9 +52,13 @@ Example week at a fictional company: a customer call goes into Minuta and become
 
 **Plano.** Splits a budget across Meta, Google Search, YouTube, TikTok, LinkedIn and Pinterest, forecasts impressions, clicks, CPA and ROAS, and compares the same plan across countries. `Media planning` `Paid social` `JavaScript`
 
-**AdsDetective.** Reads Meta's public Ad Library and ranks advertisers by how long their ads stay live. Also includes a research playbook for Meta, Google, TikTok and LinkedIn ad libraries. The demo uses sample data. `Meta Ad Library API` `Ad research`
+**AdsDetective.** Reads Meta's public Ad Library for any market and ranks advertisers by how long their ads stay live. The connection has not been run with live Meta data yet. Also includes a research playbook for Meta, Google, TikTok and LinkedIn ad libraries. The demo uses sample data. `Meta Ad Library API` `Ad research`
 
-**Rodaje.** Turns a product brief into six scenes with one camera move each, the product described the same way in every prompt, and a claims check (cures, guarantees, "clinically proven"). Nothing is ready until a named person approves. No video is generated. Example storyboards are hand-written, and the Claude mode has not been run against the live API. `Video prompts` `Claims review` `Claude API`
+**Rodaje.** Turns a product brief into six scenes and says which ones to film with a real camera and which can be generated with AI. Filmed scenes become a shoot list with lens, support and frame rate; generated ones get a prompt with the product locked. Includes a claims check. No video is generated, and the Claude mode has not been run against the live API. `Filmmaking` `AI video` `Claims review`
+
+**Recado.** Plans welcome, cart, order and after-purchase emails, checks each one (claims, consent, links, footer), and plays one customer's timeline to show what is sent and what is held back. Also works out if a list is big enough for an A/B test. Not connected to Klaviyo or HubSpot. `Email marketing` `CRM` `A/B testing`
+
+**Barrio.** Sorts comments by urgency in English, Spanish and Portuguese, drafts replies only from approved answers, hides personal data and writes the community report. Not connected to any network: comments come in as a file. `Community management` `Customer support` `Multilingual`
 
 **Pulso.** Reads ad exports from Meta, Google and TikTok (including semicolon files with decimal commas), works out CPA, ROAS, AOV and break-even, and lists tests worth running with plain caveats when there is too little data. Demo data is fictional. `Paid media reporting` `CSV` `JavaScript`
 

@@ -1,0 +1,17 @@
+{
+  "_help": "This file is the video. Change, add or delete a tool here and the video is rendered again. 'scene' picks the drawing: ranking, split, frames, week, inbox, comments, result, or list (works for any tool).",
+  "seconds": { "intro": 2.6, "tool": 2.75, "clients": 2.5, "end": 3.4 },
+  "note": "Demo data is fictional",
+  "intro": ["One product launch.", "Seven tools."],
+  "tools": [
+    { "step": "Research", "name": "AdsDetective", "line": "Which ads keep running?", "bg": "#8f2f3d", "ink": "#fff4f1", "pop": "#f3c4bd", "scene": "ranking", "unit": "days", "rows": [["Sample Tea House", 214], ["Sample Card Battler", 151], ["Sample Skin Lab", 126], ["Sample Trail Shoes", 73]] },
+    { "step": "Budget", "name": "Plano", "line": "What will the money buy?", "bg": "#1f47c7", "ink": "#ffffff", "pop": "#ffd84d", "scene": "split", "total": "$10,000", "rows": [["Meta", 40], ["Google Search", 40], ["TikTok", 10], ["LinkedIn", 5], ["Pinterest", 5]], "result": ["279", "sales forecast"] },
+    { "step": "Create", "name": "Rodaje", "line": "Film it or generate it?", "bg": "#17181c", "ink": "#f5efe3", "pop": "#ff7a3d", "scene": "frames", "approve": true, "rows": [["Hook", "FILM"], ["Reveal", "AI"], ["In hand", "FILM"], ["Detail", "FILM"], ["In use", "FILM"], ["Hero", "FILM"]] },
+    { "step": "Publish", "name": "Signalpost", "line": "One idea, a post per network.", "bg": "#ff6a2b", "ink": "#1c0f08", "pop": "#ffffff", "scene": "week", "approve": true, "rows": [["Instagram", 0, 0], ["TikTok", 1, 1], ["LinkedIn", 2, 0], ["YouTube", 3, 2], ["Pinterest", 4, 1], ["Instagram", 4, 0]] },
+    { "step": "Email", "name": "Recado", "line": "She bought. Stop selling.", "bg": "#ff9db5", "ink": "#1d2348", "pop": "#1d2348", "scene": "inbox", "approve": true, "rows": [["Welcome to the slow morning", true], ["You left your kit behind", true], ["Your order is in", true], ["Is matcha hard to make?", false], ["How we choose our matcha", false]] },
+    { "step": "Community", "name": "Barrio", "line": "The urgent one goes first.", "bg": "#0b4f45", "ink": "#f0faf5", "pop": "#ffc53d", "scene": "comments", "approve": true, "rows": [["Do you ship to Ireland?", "8 h"], ["¿Se puede con leche de avena?", "4 h"], ["A minha encomenda não chegou", "4 h"], ["My sister got a rash after this", "1 h"]] },
+    { "step": "Measure", "name": "Pulso", "line": "What paid off?", "bg": "#0b8f6a", "ink": "#ffffff", "pop": "#d7ff5c", "scene": "result", "big": ["3.02x", "return on ad spend"], "line2": ["Break-even", 1.82], "rows": [["Google", 3.94], ["Meta", 2.65], ["TikTok", 1.51]] }
+  ],
+  "clients": { "title": "And the client work.", "rows": [["Minuta", "Calls become tasks"], ["Posta", "An inbox becomes a briefing"]], "note": "AI drafts. A person decides." },
+  "end": { "name": "Alberto Machado Domínguez", "role": ["Digital Marketing", "Account Management", "AI Creative & Automation"], "url": "github.com/amachadod" }
+}
