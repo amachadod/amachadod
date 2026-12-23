@@ -2,7 +2,7 @@
 
 **Digital Marketing | Account Management | AI Creative & Automation**
 
-[albertomachado.com](https://albertomachado.com) · [LinkedIn](https://www.linkedin.com/in/alberto-machado-dom%C3%ADnguez-708290251/) · [Email](mailto:albertomachdom@gmail.com)
+[albertomachado.com](https://albertomachado.com) · [Email](#get-in-touch)
 
 <a href="https://albertomachado.com/studio/tools"><img src="video/oficio.webp" width="100%" alt="Short film of Oficio, an automation OS made of nine small AI tools for marketing. A dot travels from tool to tool while each one does its job on screen, and ends on the nine app icons and the name Alberto Machado."></a>
 
@@ -50,22 +50,16 @@ The second pack: nine tools for growth marketing and paid media. They share one 
 - **When unsure, they ask.** Unclear cases go to a person instead of being guessed.
 - **Honest demos.** The brands and data are fictional and labelled. The live connections (Meta, Gmail, Linear, HubSpot, Upload-Post) are written but not yet tested with real accounts.
 
-**Also here:** [Threadline](https://github.com/amachadod/threadline) (documents that answer questions with sources), [AI Front Desk](https://github.com/amachadod/ai-front-desk) (how a company can adopt AI safely) and a [job alerts workflow](https://github.com/amachadod/job-alerts-flow) for n8n, not yet run live.
-
 <details>
 <summary><b>More detail on each tool</b></summary>
 
-**Technical notes.** Plain JavaScript on Node.js 20+, no dependencies to install. Tools treat outside text as data, not instructions, and the demos include prompt-injection examples to show it. Logs keep counts only, never content. 203 automated tests across ten tools run on every change, plus 49 in Oficio Growth. Both films are also [drawn by code](video/README.md). I directed the concept, identity, film and sound, and made them with Claude as assistant.
+**Technical notes.** Plain JavaScript on Node.js 20+, no dependencies to install. Tools treat outside text as data, not instructions, and the demos include prompt-injection examples to show it. Logs keep counts only, never content. 165 automated tests across eight tools run on every change, plus 49 in Oficio Growth. Both films are also [drawn by code](video/README.md). I directed the concept, identity, film and sound, and made them with Claude as assistant.
 
 **Oficio Growth.** Reads exports from Google Trends, Keyword Planner, Search Console, Google Ads, Meta and Google Analytics, in the browser or the command line. The nine tools are rules and sums, not AI, so the same file always gives the same answer; Claude is optional and only drafts words. Tested on example files, not yet on a live ad account. `Google Ads` `UTM and GA4` `SEO` `A/B testing` `Budget pacing`
-
-**AI Front Desk.** People submit an AI idea in plain words; rule-based triage asks for what's missing, scores value, effort, data sensitivity and risk, spots duplicates and routes it to the right tool. A person approves with a recorded reason. Includes an adoption kit (prompt library, 40-minute training outline, one-page AI use policy) and a dashboard. `AI adoption` `AI governance` `Claude API`
 
 **Signalpost.** Checks every post against each network's rules (length, hashtags, media) and schedules through Upload-Post only after the drafts are approved in a pull request. Includes a content calendar. `Claude API` `Upload-Post API` `GitHub Actions`
 
 **Minuta.** Granola call notes in; Claude extracts what was agreed using a plain-English playbook per team (sales, account management, marketing, customer success, internal). Output goes to Linear or a CRM, each task with the quote that proves it. `Linear API` `HubSpot API` `Granola API` `Zapier`
-
-**Threadline.** Reads briefs, call notes, emails or notes and builds linked Obsidian notes, with every connection backed by a quote. Handbook mode works on Notion exports, cites the page in every answer and flags out-of-date or conflicting pages. `Knowledge graphs` `Obsidian` `GitHub API`
 
 **Posta.** Reads new email every morning, sends a briefing, turns real work into Linear tasks and drafts replies in Gmail. Treats every email as untrusted. `Gmail API` `Linear API` `OAuth 2.0`
 
@@ -81,10 +75,14 @@ The second pack: nine tools for growth marketing and paid media. They share one 
 
 **Pulso.** Reads ad exports from Meta, Google and TikTok (including semicolon files with decimal commas), works out CPA, ROAS, AOV and break-even, and lists tests worth running with plain caveats when there is too little data. Demo data is fictional. `Paid media reporting` `CSV` `JavaScript`
 
-**Job alerts flow.** An [n8n workflow](https://github.com/amachadod/job-alerts-flow) that reads a job feed, keeps remote roles and adds them to a Google Sheet. Designed, not yet tested with live accounts. `n8n` `Google Sheets`
-
 </details>
 
 ### Get in touch
 
-[albertomachdom@gmail.com](mailto:albertomachdom@gmail.com) · [LinkedIn](https://www.linkedin.com/in/alberto-machado-dom%C3%ADnguez-708290251/)
+Copy my email with the button on the right, or [write to me from Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=albertomachdom@gmail.com) or [from Outlook](https://outlook.office.com/mail/deeplink/compose?to=albertomachdom@gmail.com).
+
+```
+albertomachdom@gmail.com
+```
+
+Website: [albertomachado.com](https://albertomachado.com)
