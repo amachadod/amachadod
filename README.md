@@ -6,7 +6,7 @@
 
 <a href="https://amachadod.github.io/oficio/"><img src="video/oficio.webp" width="100%" alt="Short film of Oficio, an automation OS made of nine small AI tools for marketing. A dot travels from tool to tool while each one does its job on screen, and ends on the nine app icons and the name Alberto Machado."></a>
 
-<a href="https://amachadod.github.io/oficio/"><img src="video/open-oficio.png" width="100%" alt="Open the Oficio website"></a>
+<a href="https://amachadod.github.io/oficio/"><img src="video/open-oficio.png" height="46" alt="Open the Oficio website"></a>
 
 I plan and read paid media, keep client work organised, film and edit, and use AI to make the slow parts faster.
 
@@ -18,7 +18,7 @@ The second pack: nine tools for growth marketing and paid media. They share one 
 
 <a href="https://amachadod.github.io/oficio-growth/"><img src="video/oficio-growth.webp" width="100%" alt="Short film of Oficio Growth in the dark: the lights go off and nine new apps appear, each lit in its own colour, telling the story of one small campaign from the first trend to the launch."></a>
 
-<a href="https://amachadod.github.io/oficio-growth/"><img src="video/open-oficio-growth.png" width="100%" alt="Open the Oficio Growth website"></a>
+<a href="https://amachadod.github.io/oficio-growth/"><img src="video/open-oficio-growth.png" height="46" alt="Open the Oficio Growth website"></a>
 
 ### What they have in common
 
