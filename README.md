@@ -6,11 +6,11 @@
 
 <a href="https://albertomachado.com/studio/tools"><img src="video/oficio.webp" width="100%" alt="Short film of Oficio, an automation OS made of nine small AI tools for marketing. A dot travels from tool to tool while each one does its job on screen, and ends on the nine app icons and the name Alberto Machado."></a>
 
-<p align="right"><sub><a href="https://albertomachado.com/studio/tools">Watch the full film with sound</a></sub></p>
+<p align="right"><sub><a href="https://amachadod.github.io/oficio/">Open Oficio and try the apps</a> · <a href="https://albertomachado.com/studio/tools">Watch the full film with sound</a></sub></p>
 
 I plan and read paid media, keep client work organised, film and edit, and use AI to make the slow parts faster.
 
-**Oficio** is the automation OS I built for that: nine AI tools, made for marketing and adaptable to other fields. Below them is the new part, [Oficio Growth](#oficio-growth): nine more for growth marketing and paid media. Each one has a demo you can click in under a minute.
+**[Oficio](https://amachadod.github.io/oficio/)** is the automation OS I built for that: nine AI tools, made for marketing and adaptable to other fields. Below them is the new part, [Oficio Growth](#oficio-growth): nine more for growth marketing and paid media. Each one has a demo you can click in under a minute.
 
 <table>
 <tr><td width="76"><a href="https://amachadod.github.io/adsdetective/"><img src="icons/adsdetective.png" width="52" height="52" alt="AdsDetective demo"></a></td><td><b><a href="https://github.com/amachadod/adsdetective">AdsDetective</a></b><br>Finds the competitor ads that keep running</td><td>Research</td><td nowrap><a href="https://amachadod.github.io/adsdetective/">Open demo</a></td></tr>
