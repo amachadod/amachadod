@@ -10,7 +10,7 @@
 
 I plan and read paid media, keep client work organised, film and edit, and use AI to make the slow parts faster.
 
-**Oficio** is the automation OS I built for that: nine AI tools, made for marketing and adaptable to other fields. Each one has a demo you can click in under a minute.
+**Oficio** is the automation OS I built for that: nine AI tools, made for marketing and adaptable to other fields. Below them is the new part, [Oficio Growth](#oficio-growth): nine more for growth marketing and paid media. Each one has a demo you can click in under a minute.
 
 <table>
 <tr><td width="76"><a href="https://amachadod.github.io/adsdetective/"><img src="icons/adsdetective.png" width="52" height="52" alt="AdsDetective demo"></a></td><td><b><a href="https://github.com/amachadod/adsdetective">AdsDetective</a></b><br>Finds the competitor ads that keep running</td><td>Research</td><td nowrap><a href="https://amachadod.github.io/adsdetective/">Open demo</a></td></tr>
@@ -24,6 +24,26 @@ I plan and read paid media, keep client work organised, film and edit, and use A
 <tr><td width="76"><a href="https://amachadod.github.io/posta/"><img src="icons/posta.png" width="52" height="52" alt="Posta demo"></a></td><td><b><a href="https://github.com/amachadod/posta">Posta</a></b><br>Turns an inbox into a morning briefing and reply drafts</td><td>Inbox</td><td nowrap><a href="https://amachadod.github.io/posta/">Open demo</a></td></tr>
 </table>
 
+### Oficio Growth
+
+The second pack: nine tools for growth marketing and paid media. They share one campaign file, so what one tool finds, the calendar already knows.
+
+<a href="https://amachadod.github.io/oficio-growth/"><img src="video/oficio-growth.webp" width="100%" alt="Short film of Oficio Growth in the dark: the lights go off and nine new apps appear, each lit in its own colour, telling the story of one small campaign from the first trend to the launch."></a>
+
+<p align="right"><sub><a href="https://amachadod.github.io/oficio-growth/">Watch it with sound and try the tools</a> · <a href="https://github.com/amachadod/oficio-growth">See the code</a></sub></p>
+
+<table>
+<tr><td width="76"><a href="https://amachadod.github.io/oficio-growth/marea/"><img src="icons/marea.png" width="52" height="52" alt="Marea demo"></a></td><td><b><a href="https://amachadod.github.io/oficio-growth/marea/">Marea</a></b><br>Spots a search trend while it is still growing</td><td>Trends</td><td nowrap><a href="https://amachadod.github.io/oficio-growth/marea/">Open demo</a></td></tr>
+<tr><td width="76"><a href="https://amachadod.github.io/oficio-growth/faro/"><img src="icons/faro.png" width="52" height="52" alt="Faro demo"></a></td><td><b><a href="https://amachadod.github.io/oficio-growth/faro/">Faro</a></b><br>Finds which pages are worth writing, with a brief for each</td><td>SEO</td><td nowrap><a href="https://amachadod.github.io/oficio-growth/faro/">Open demo</a></td></tr>
+<tr><td width="76"><a href="https://amachadod.github.io/oficio-growth/gancho/"><img src="icons/gancho.png" width="52" height="52" alt="Gancho demo"></a></td><td><b><a href="https://amachadod.github.io/oficio-growth/gancho/">Gancho</a></b><br>Finds where a short video loses people and fixes the first words</td><td>Video</td><td nowrap><a href="https://amachadod.github.io/oficio-growth/gancho/">Open demo</a></td></tr>
+<tr><td width="76"><a href="https://amachadod.github.io/oficio-growth/compas/"><img src="icons/compas.png" width="52" height="52" alt="Compás demo"></a></td><td><b><a href="https://amachadod.github.io/oficio-growth/compas/">Compás</a></b><br>Puts every tool on one calendar and warns about clashes</td><td>Plan</td><td nowrap><a href="https://amachadod.github.io/oficio-growth/compas/">Open demo</a></td></tr>
+<tr><td width="76"><a href="https://amachadod.github.io/oficio-growth/salida/"><img src="icons/salida.png" width="52" height="52" alt="Salida demo"></a></td><td><b><a href="https://amachadod.github.io/oficio-growth/salida/">Salida</a></b><br>Checks links, tracking, audiences and budget before you pay</td><td>Launch</td><td nowrap><a href="https://amachadod.github.io/oficio-growth/salida/">Open demo</a></td></tr>
+<tr><td width="76"><a href="https://amachadod.github.io/oficio-growth/caudal/"><img src="icons/caudal.png" width="52" height="52" alt="Caudal demo"></a></td><td><b><a href="https://amachadod.github.io/oficio-growth/caudal/">Caudal</a></b><br>Says if the budget is going too fast and what to spend each day</td><td>Budget</td><td nowrap><a href="https://amachadod.github.io/oficio-growth/caudal/">Open demo</a></td></tr>
+<tr><td width="76"><a href="https://amachadod.github.io/oficio-growth/criba/"><img src="icons/criba.png" width="52" height="52" alt="Criba demo"></a></td><td><b><a href="https://amachadod.github.io/oficio-growth/criba/">Criba</a></b><br>Finds the searches that cost money and never sell</td><td>Google Ads</td><td nowrap><a href="https://amachadod.github.io/oficio-growth/criba/">Open demo</a></td></tr>
+<tr><td width="76"><a href="https://amachadod.github.io/oficio-growth/duelo/"><img src="icons/duelo.png" width="52" height="52" alt="Duelo demo"></a></td><td><b><a href="https://amachadod.github.io/oficio-growth/duelo/">Duelo</a></b><br>Says if ad B is really better or only lucky</td><td>A/B test</td><td nowrap><a href="https://amachadod.github.io/oficio-growth/duelo/">Open demo</a></td></tr>
+<tr><td width="76"><a href="https://amachadod.github.io/oficio-growth/embudo/"><img src="icons/embudo.png" width="52" height="52" alt="Embudo demo"></a></td><td><b><a href="https://amachadod.github.io/oficio-growth/embudo/">Embudo</a></b><br>Shows where people leave and what fixing it is worth</td><td>Funnel</td><td nowrap><a href="https://amachadod.github.io/oficio-growth/embudo/">Open demo</a></td></tr>
+</table>
+
 ### What they have in common
 
 - **AI drafts, a person decides.** Nothing is sent, posted or deleted without approval.
@@ -35,7 +55,9 @@ I plan and read paid media, keep client work organised, film and edit, and use A
 <details>
 <summary><b>More detail on each tool</b></summary>
 
-**Technical notes.** Plain JavaScript on Node.js 20+, no dependencies to install. Tools treat outside text as data, not instructions, and the demos include prompt-injection examples to show it. Logs keep counts only, never content. 203 automated tests across ten tools run on every change. The film at the top is also [drawn by code](video/README.md). I directed the concept, identity, film and sound, and made them with Claude as assistant.
+**Technical notes.** Plain JavaScript on Node.js 20+, no dependencies to install. Tools treat outside text as data, not instructions, and the demos include prompt-injection examples to show it. Logs keep counts only, never content. 203 automated tests across ten tools run on every change, plus 49 in Oficio Growth. Both films are also [drawn by code](video/README.md). I directed the concept, identity, film and sound, and made them with Claude as assistant.
+
+**Oficio Growth.** Reads exports from Google Trends, Keyword Planner, Search Console, Google Ads, Meta and Google Analytics, in the browser or the command line. The nine tools are rules and sums, not AI, so the same file always gives the same answer; Claude is optional and only drafts words. Tested on example files, not yet on a live ad account. `Google Ads` `UTM and GA4` `SEO` `A/B testing` `Budget pacing`
 
 **AI Front Desk.** People submit an AI idea in plain words; rule-based triage asks for what's missing, scores value, effort, data sensitivity and risk, spots duplicates and routes it to the right tool. A person approves with a recorded reason. Includes an adoption kit (prompt library, 40-minute training outline, one-page AI use policy) and a dashboard. `AI adoption` `AI governance` `Claude API`
 
