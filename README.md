@@ -4,25 +4,13 @@
 
 [albertomachado.com](https://albertomachado.com) · [Email](#get-in-touch)
 
-<a href="https://albertomachado.com/studio/tools"><img src="video/oficio.webp" width="100%" alt="Short film of Oficio, an automation OS made of nine small AI tools for marketing. A dot travels from tool to tool while each one does its job on screen, and ends on the nine app icons and the name Alberto Machado."></a>
+<a href="https://amachadod.github.io/oficio/"><img src="video/oficio.webp" width="100%" alt="Short film of Oficio, an automation OS made of nine small AI tools for marketing. A dot travels from tool to tool while each one does its job on screen, and ends on the nine app icons and the name Alberto Machado."></a>
 
-<p align="right"><sub><a href="https://amachadod.github.io/oficio/">Open Oficio and try the apps</a> · <a href="https://albertomachado.com/studio/tools">Watch the full film with sound</a></sub></p>
+<a href="https://amachadod.github.io/oficio/"><img src="video/open-oficio.png" width="100%" alt="Open the Oficio website"></a>
 
 I plan and read paid media, keep client work organised, film and edit, and use AI to make the slow parts faster.
 
-**[Oficio](https://amachadod.github.io/oficio/)** is the automation OS I built for that: nine AI tools, made for marketing and adaptable to other fields. Below them is the new part, [Oficio Growth](#oficio-growth): nine more for growth marketing and paid media. Each one has a demo you can click in under a minute.
-
-<table>
-<tr><td width="76"><a href="https://amachadod.github.io/adsdetective/"><img src="icons/adsdetective.png" width="52" height="52" alt="AdsDetective demo"></a></td><td><b><a href="https://github.com/amachadod/adsdetective">AdsDetective</a></b><br>Finds the competitor ads that keep running</td><td>Research</td><td nowrap><a href="https://amachadod.github.io/adsdetective/">Open demo</a></td></tr>
-<tr><td width="76"><a href="https://amachadod.github.io/plano/"><img src="icons/plano.png" width="52" height="52" alt="Plano demo"></a></td><td><b><a href="https://github.com/amachadod/plano">Plano</a></b><br>Shows what a budget can buy in 20 markets and 6 channels</td><td>Budget</td><td nowrap><a href="https://amachadod.github.io/plano/">Open demo</a></td></tr>
-<tr><td width="76"><a href="https://amachadod.github.io/rodaje/"><img src="icons/rodaje.png" width="52" height="52" alt="Rodaje demo"></a></td><td><b><a href="https://github.com/amachadod/rodaje">Rodaje</a></b><br>Turns a brief into a video plan: what to film, what to generate with AI</td><td>Create</td><td nowrap><a href="https://amachadod.github.io/rodaje/">Open demo</a></td></tr>
-<tr><td width="76"><a href="https://amachadod.github.io/signalpost/"><img src="icons/signalpost.png" width="52" height="52" alt="Signalpost demo"></a></td><td><b><a href="https://github.com/amachadod/signalpost">Signalpost</a></b><br>Writes a week of posts, one for each network</td><td>Publish</td><td nowrap><a href="https://amachadod.github.io/signalpost/">Open demo</a></td></tr>
-<tr><td width="76"><a href="https://amachadod.github.io/recado/"><img src="icons/recado.png" width="52" height="52" alt="Recado demo"></a></td><td><b><a href="https://github.com/amachadod/recado">Recado</a></b><br>Plans email flows and stops selling once someone buys</td><td>Email</td><td nowrap><a href="https://amachadod.github.io/recado/">Open demo</a></td></tr>
-<tr><td width="76"><a href="https://amachadod.github.io/barrio/"><img src="icons/barrio.png" width="52" height="52" alt="Barrio demo"></a></td><td><b><a href="https://github.com/amachadod/barrio">Barrio</a></b><br>Puts the urgent comment first and answers in English, Spanish and Portuguese</td><td>Community</td><td nowrap><a href="https://amachadod.github.io/barrio/">Open demo</a></td></tr>
-<tr><td width="76"><a href="https://amachadod.github.io/pulso/"><img src="icons/pulso.png" width="52" height="52" alt="Pulso demo"></a></td><td><b><a href="https://github.com/amachadod/pulso">Pulso</a></b><br>Reads Meta, Google and TikTok exports and shows which ads paid off</td><td>Measure</td><td nowrap><a href="https://amachadod.github.io/pulso/">Open demo</a></td></tr>
-<tr><td width="76"><a href="https://amachadod.github.io/minuta/"><img src="icons/minuta.png" width="52" height="52" alt="Minuta demo"></a></td><td><b><a href="https://github.com/amachadod/minuta">Minuta</a></b><br>Turns call notes into tasks with owners and deadlines</td><td>Calls</td><td nowrap><a href="https://amachadod.github.io/minuta/">Open demo</a></td></tr>
-<tr><td width="76"><a href="https://amachadod.github.io/posta/"><img src="icons/posta.png" width="52" height="52" alt="Posta demo"></a></td><td><b><a href="https://github.com/amachadod/posta">Posta</a></b><br>Turns an inbox into a morning briefing and reply drafts</td><td>Inbox</td><td nowrap><a href="https://amachadod.github.io/posta/">Open demo</a></td></tr>
-</table>
+**[Oficio](https://amachadod.github.io/oficio/)** is the automation OS I built for that: nine AI tools, made for marketing and adaptable to other fields. Open the website, pick an app and try it. Everything runs in your browser.
 
 ### Oficio Growth
 
@@ -30,19 +18,7 @@ The second pack: nine tools for growth marketing and paid media. They share one 
 
 <a href="https://amachadod.github.io/oficio-growth/"><img src="video/oficio-growth.webp" width="100%" alt="Short film of Oficio Growth in the dark: the lights go off and nine new apps appear, each lit in its own colour, telling the story of one small campaign from the first trend to the launch."></a>
 
-<p align="right"><sub><a href="https://amachadod.github.io/oficio-growth/">Watch it with sound and try the tools</a> · <a href="https://github.com/amachadod/oficio-growth">See the code</a></sub></p>
-
-<table>
-<tr><td width="76"><a href="https://amachadod.github.io/oficio-growth/marea/"><img src="icons/marea.png" width="52" height="52" alt="Marea demo"></a></td><td><b><a href="https://amachadod.github.io/oficio-growth/marea/">Marea</a></b><br>Spots a search trend while it is still growing</td><td>Trends</td><td nowrap><a href="https://amachadod.github.io/oficio-growth/marea/">Open demo</a></td></tr>
-<tr><td width="76"><a href="https://amachadod.github.io/oficio-growth/faro/"><img src="icons/faro.png" width="52" height="52" alt="Faro demo"></a></td><td><b><a href="https://amachadod.github.io/oficio-growth/faro/">Faro</a></b><br>Finds which pages are worth writing, with a brief for each</td><td>SEO</td><td nowrap><a href="https://amachadod.github.io/oficio-growth/faro/">Open demo</a></td></tr>
-<tr><td width="76"><a href="https://amachadod.github.io/oficio-growth/gancho/"><img src="icons/gancho.png" width="52" height="52" alt="Gancho demo"></a></td><td><b><a href="https://amachadod.github.io/oficio-growth/gancho/">Gancho</a></b><br>Finds where a short video loses people and fixes the first words</td><td>Video</td><td nowrap><a href="https://amachadod.github.io/oficio-growth/gancho/">Open demo</a></td></tr>
-<tr><td width="76"><a href="https://amachadod.github.io/oficio-growth/compas/"><img src="icons/compas.png" width="52" height="52" alt="Compás demo"></a></td><td><b><a href="https://amachadod.github.io/oficio-growth/compas/">Compás</a></b><br>Puts every tool on one calendar and warns about clashes</td><td>Plan</td><td nowrap><a href="https://amachadod.github.io/oficio-growth/compas/">Open demo</a></td></tr>
-<tr><td width="76"><a href="https://amachadod.github.io/oficio-growth/salida/"><img src="icons/salida.png" width="52" height="52" alt="Salida demo"></a></td><td><b><a href="https://amachadod.github.io/oficio-growth/salida/">Salida</a></b><br>Checks links, tracking, audiences and budget before you pay</td><td>Launch</td><td nowrap><a href="https://amachadod.github.io/oficio-growth/salida/">Open demo</a></td></tr>
-<tr><td width="76"><a href="https://amachadod.github.io/oficio-growth/caudal/"><img src="icons/caudal.png" width="52" height="52" alt="Caudal demo"></a></td><td><b><a href="https://amachadod.github.io/oficio-growth/caudal/">Caudal</a></b><br>Says if the budget is going too fast and what to spend each day</td><td>Budget</td><td nowrap><a href="https://amachadod.github.io/oficio-growth/caudal/">Open demo</a></td></tr>
-<tr><td width="76"><a href="https://amachadod.github.io/oficio-growth/criba/"><img src="icons/criba.png" width="52" height="52" alt="Criba demo"></a></td><td><b><a href="https://amachadod.github.io/oficio-growth/criba/">Criba</a></b><br>Finds the searches that cost money and never sell</td><td>Google Ads</td><td nowrap><a href="https://amachadod.github.io/oficio-growth/criba/">Open demo</a></td></tr>
-<tr><td width="76"><a href="https://amachadod.github.io/oficio-growth/duelo/"><img src="icons/duelo.png" width="52" height="52" alt="Duelo demo"></a></td><td><b><a href="https://amachadod.github.io/oficio-growth/duelo/">Duelo</a></b><br>Says if ad B is really better or only lucky</td><td>A/B test</td><td nowrap><a href="https://amachadod.github.io/oficio-growth/duelo/">Open demo</a></td></tr>
-<tr><td width="76"><a href="https://amachadod.github.io/oficio-growth/embudo/"><img src="icons/embudo.png" width="52" height="52" alt="Embudo demo"></a></td><td><b><a href="https://amachadod.github.io/oficio-growth/embudo/">Embudo</a></b><br>Shows where people leave and what fixing it is worth</td><td>Funnel</td><td nowrap><a href="https://amachadod.github.io/oficio-growth/embudo/">Open demo</a></td></tr>
-</table>
+<a href="https://amachadod.github.io/oficio-growth/"><img src="video/open-oficio-growth.png" width="100%" alt="Open the Oficio Growth website"></a>
 
 ### What they have in common
 
